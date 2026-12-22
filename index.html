@@ -734,20 +734,19 @@
           <button type="button" class="dads-btn" style="padding:2px 8px;font-size:11px;" onclick="toggleToc()">閉じる</button>
         </div>
         <div class="toc-heading">構成コンセプト</div>
-        <ul class="toc-list"><li><a href="#sec-comp">ハッシュ＋ヨル構成 メモ</a></li></ul>
+        <ul class="toc-list"><li><a href="#sec-comp">ハッシュ＋ヨル構成 メモ</a></li><li><a href="#sec-default">デフォルト・セット</a></li></ul>
         <div class="toc-heading">攻撃の型・タグ（Attack）</div>
         <ul class="toc-list">
 <li><a href="#atk-a">Aエグゼキュート（25R・14勝11敗）</a></li>
 <li><a href="#atk-b">Bエグゼキュート（16R・9勝7敗）</a></li>
-<li><a href="#atk-rush">ラッシュ（高速ヒット）（2R・2勝0敗）</a></li>
-<li><a href="#atk-ult">ULT合わせの攻め（7R・6勝1敗）</a></li>
+<li><a href="#atk-ult">ULT使用ラウンド（検出分）（10R・6勝4敗）</a></li>
 <li><a href="#atk-post">ポストプラント（設置後の守り）（23R・17勝6敗）</a></li>
   </ul>
         <div class="toc-heading">防衛の型（Defense）</div>
         <ul class="toc-list">
 <li><a href="#def-a">A防衛（18R・12勝6敗）</a></li>
 <li><a href="#def-b">B防衛（6R・3勝3敗）</a></li>
-<li><a href="#def-retake">リテイク（8R・8勝0敗）</a></li>
+<li><a href="#def-retake">リテイク（設置許容ラウンド）（14R・7勝7敗）</a></li>
   </ul>
         <div class="toc-heading">データ索引</div>
         <ul class="toc-list"><li><a href="#sec-appendix">全 75 ラウンド一覧</a></li></ul>
@@ -756,7 +755,7 @@
       <main class="content-col">
         <div class="playbook-search-bar">
           <button type="button" class="dads-btn" id="tocToggleBtn" onclick="toggleToc()">目次を隠す</button>
-          <input type="search" class="dads-input" style="max-width:none;" placeholder="プレイブック内を検索（例: 設置, リテイク, ラッシュ, boni, smoke...）" oninput="filterPlaybook(this.value)">
+          <input type="search" class="dads-input" style="max-width:none;" placeholder="プレイブック内を検索（例: 設置, リテイク, デフォルト, boni, smoke...）" oninput="filterPlaybook(this.value)">
           <button class="dads-btn" onclick="window.print()">印刷 / PDF</button>
           <button type="button" class="dads-btn" id="themeToggleBtn" onclick="toggleTheme()">ライトテーマ</button>
         </div>
@@ -765,16 +764,21 @@
           <div class="stat-card"><div class="lbl">対象試合</div><div class="val">4 試合（3勝1敗）</div></div>
           <div class="stat-card"><div class="lbl">対象ラウンド</div><div class="val">75 R（43勝32敗）</div></div>
           <div class="stat-card"><div class="lbl">映像解析済みラウンド（vreplay）</div><div class="val">75 / 75 R（GIF 66 R）</div></div>
-          <div class="stat-card"><div class="lbl">掲載した型・セット</div><div class="val">8 種類</div></div>
+          <div class="stat-card"><div class="lbl">掲載した型・セット</div><div class="val">7 種類</div></div>
         </div>
 
         <section id="sec-comp">
           <h2 class="section-h2">1. 構成コンセプト（ハッシュ＋ヨル構成）</h2>
-          <div class="memo-panel"><div class="memo-block"><ul class="memo-list"><li><strong>SRB Bind comp（ハッシュ＋ヨル構成）</strong></li><li>Boni = Hush（ハッシュ）／ Smoke = Yoru（ヨル）／ Kyu = Fade（フェイド）／ NiSMO = Brimstone（ブリムストーン）／ zander = Viper（ヴァイパー）</li><li>VCT 2027 Americas Kickoff NA予選で使われた全4試合・75ラウンドが対象で、4試合すべて同一構成。SRBはこの大会を優勝</li><li>戦績は3勝1敗（ENVYに4-13で敗北）、ラウンドは <strong>43勝32敗（57.3%）</strong>。攻撃 <strong>25勝20敗（55.6%）</strong> ／ 防衛 <strong>18勝12敗（60.0%）</strong>と防衛がやや上</li><li>数値出典: vlr.gg＋vreplay映像解析（勝敗は全75ラウンドでvlrと一致を検証済み）。GIFは66/75ラウンド分</li><li><strong>検出の注記</strong>: 決勝YFP戦は動画検出が部分的で、6ラウンド（R4・8・10・15・18・20）は勝敗のみ記録、3ラウンドはGIFなし、5ラウンドはキルフィードなし。FBや配置の集計は検出できたラウンド分のみ</li></ul></div><div class="memo-block"><h3 class="memo-sub">強み</h3><ul class="memo-list"><li><strong>防衛の固定配置が極端に明確</strong></li><li class="memo-arrow">→ NiSMO（Brimstone）は検出21回中A 20回とAアンカー完全固定。B側はzander（Viper）B 17回（n=20）とKyu（Fade）B 16回（n=20）の2人固定</li><li class="memo-arrow">→ A防衛は 12勝6敗、リテイク判定は 8ラウンド全勝と、固定＋リテイクの両輪が機能</li><li><strong>FB取得時の変換率が高い</strong></li><li class="memo-arrow">→ FB取得36ラウンド（検出分）は 28勝8敗（77.8%）。取得者はSmoke 11回・Boni 7回・zander 0回・NiSMO 5回・Kyu 5回と分散</li><li><strong>設置後の守りが両サイトで安定</strong></li><li class="memo-arrow">→ 設置ラウンド（検出分）は 17勝6敗（73.9%）で、A 12勝4敗／B 5勝2敗とサイト差が小さい</li></ul></div><div class="memo-block"><h3 class="memo-sub">弱み</h3><ul class="memo-list"><li><strong>ENVY戦はFB喪失が全敗に直結した</strong></li><li class="memo-arrow">→ ENVY戦（4-13）はFBを落とした10ラウンドが0勝10敗。大会全体でもFB喪失ラウンドは 9勝18敗（33.3%、検出分）で、FBを落とした後の立て直しがこの構成の生命線</li><li><strong>攻撃の取り切りは6割弱</strong></li><li class="memo-arrow">→ 攻撃は 25勝20敗（55.6%）。A・Bどちらのエグゼキュートも56%前後で、アビスの攻撃（67%）ほどは押し切れていない</li><li><strong>ピストルは互角</strong></li><li class="memo-arrow">→ ピストルラウンドは 5勝3敗（攻撃 3勝1敗／防衛 2勝2敗）</li></ul></div><div class="memo-block"><h3 class="memo-sub">防衛の配置（実測）</h3><ul class="memo-list"><li><strong>A=Brimstone固定、B=Viper+Fade固定（実測）</strong></li><li class="memo-arrow">→ 防衛27ラウンドの開始時点（1:40）の検出ベース実測（YFP戦の検出漏れ分を除く）</li><li class="memo-arrow">→ NiSMO（Brimstone）: A 20回（n=21）／ zander（Viper）: B 17回（n=20）／ Kyu（Fade）: B 16回（n=20）</li><li><strong>YoruはA寄せ、Hushは完全フレックス（実測）</strong></li><li class="memo-arrow">→ Smoke（Yoru）: A 14回／B 5回（n=20）とNiSMO側に寄る</li><li class="memo-arrow">→ Boni（Hush）: A 10回／B 10回（n=20）と完全に均等で、初動の情報とFBで動く役回り</li><li class="memo-arrow">→ ※ 図解はTactiValで後日追加</li></ul></div><div class="memo-block"><h3 class="memo-sub">攻撃の形（実測）</h3><ul class="memo-list"><li><strong>A本命寄りの二択＋テレポーター運用</strong></li><li class="memo-arrow">→ 主戦場（検出分）はA 25ラウンド・B 16ラウンド、設置はA 16回・B 7回</li><li class="memo-arrow">→ 勝率はA・Bとも56%前後で互角。勝敗を分けるのは攻め先より「FBを取れるか」と「設置後に守れるか」</li><li><strong>攻撃の初期配置は実測不可</strong></li><li class="memo-arrow">→ 放送ミニマップの仕様で攻撃側の選手アイコンが表示されず、選手単位の初期配置は測定できない。デフォルトの形はGIFの動きからの推定になるため、ここでは断定しない</li></ul></div></div>
+          <div class="memo-panel"><div class="memo-block"><ul class="memo-list"><li><strong>SRB Bind comp（ハッシュ＋ヨル構成）</strong></li><li>Boni = Hush（ハッシュ）／ Smoke = Yoru（ヨル）／ Kyu = Fade（フェイド）／ NiSMO = Brimstone（ブリムストーン）／ zander = Viper（ヴァイパー）</li><li>VCT 2027 Americas Kickoff NA予選で使われた全4試合・75ラウンドが対象で、4試合すべて同一構成。SRBはこの大会を優勝</li><li>戦績は3勝1敗（ENVYに4-13で敗北）、ラウンドは <strong>43勝32敗（57.3%）</strong>。攻撃 <strong>25勝20敗（55.6%）</strong> ／ 防衛 <strong>18勝12敗（60.0%）</strong>と防衛がやや上</li><li>数値出典: vlr.gg＋vreplay映像解析（勝敗は全75ラウンドでvlrと一致を検証済み）。GIFは66/75ラウンド分</li><li><strong>検出の注記</strong>: 決勝YFP戦は動画検出が部分的で、6ラウンド（R4・8・10・15・18・20）は勝敗のみ記録、3ラウンドはGIFなし、5ラウンドはキルフィードなし。FBや配置の集計は検出できたラウンド分のみ</li></ul></div><div class="memo-block"><h3 class="memo-sub">強み</h3><ul class="memo-list"><li><strong>FB取得時の変換率が極めて高い（実測）</strong></li><li class="memo-arrow">→ FB取得36ラウンド（検出分）は 28勝8敗（77.8%）［攻撃 18勝5敗／防衛 10勝3敗］。取得者はSmoke 11回・Boni 7回・zander 6回・Kyu 5回・NiSMO 5回（未特定2回）と全員に分散しつつ、Smoke（FB収支+6）とBoni（K/D 53/40でチーム最高・マルチキル5回）が撃ち合いを牽引</li><li><strong>A3人守りを軸とした防衛とAサイトの堅さ（実測）</strong></li><li class="memo-arrow">→ 防衛主戦場Aは 12勝6敗（66.7%、18ラウンド）、中盤セットアップ検出20ラウンド中「A3人守り」系13ラウンドは 10勝3敗（76.9%）と高勝率</li><li><strong>設置到達時の高いクロージング力（実測）</strong></li><li class="memo-arrow">→ 攻撃の設置ラウンドは 17勝6敗（73.9%）［A設置 12勝4敗（75.0%）／ B設置 5勝2敗（71.4%・少数）］</li><li><strong>経済有利ラウンドの取り切り（実測）</strong></li><li class="memo-arrow">→ 経済有利（full vs half / full vs eco / half vs eco）の合計は 15勝2敗（88.2%、17ラウンド）と取りこぼしが少ない。ピストルも 5勝3敗（62.5%・8ラウンドと少数）と勝ち越し</li></ul></div><div class="memo-block"><h3 class="memo-sub">弱み</h3><ul class="memo-list"><li><strong>イーブンバイ（full vs full）での負け越し（実測）</strong></li><li class="memo-arrow">→ full vs full は 18勝20敗（47.4%、38ラウンド）と負け越しており、ガチのフルバイ対決での再現性に課題。特にENVY戦（4-13）は攻守ともに崩れた（他3試合合計39勝19敗・67.2%との落差が大きい）</li><li><strong>FB喪失後の立て直し（実測）</strong></li><li class="memo-arrow">→ FB喪失時は 9勝18敗（33.3%、27ラウンド）まで勝率が落ち込む。ENVY戦ではFBを落とした10ラウンドが0勝10敗（実データで確認済み）</li><li><strong>攻撃の設置到達率とB攻めの入りづらさ（実測）</strong></li><li class="memo-arrow">→ 攻撃45ラウンド中、設置到達は23ラウンド（51.1%、未検出3ラウンドを含むため下限）。特にB主戦場は設置到達率43.8%（7/16ラウンド）とA（64.0%、16/25ラウンド）より低い</li><li><strong>防衛リテイクは互角にとどまる（実測）</strong></li><li class="memo-arrow">→ 防衛で設置を許容した検出分14ラウンドは 7勝7敗（50.0%）。旧版の「リテイク8ラウンド全勝」は勝因タグによる見かけの数字で、実イベント定義では互角</li></ul></div><div class="memo-block"><h3 class="memo-sub">防衛の配置（実測）</h3><ul class="memo-list"><li><strong>開幕はA=Brimstone・B=Viper+Fadeを軸に、YoruがA寄り・Hushが完全フレックス（実測）</strong></li><li class="memo-arrow">→ 防衛開始時点（1:40）の検出ベース実測（検出27ラウンド、YFP戦の検出漏れ分を除く）</li><li class="memo-arrow">→ NiSMO（Brimstone）: A 20回（n=21）、中盤もA Site 9回・A Lamps 5回とA完全アンカー</li><li class="memo-arrow">→ zander（Viper）: 開幕B 17回（n=20）、中盤もB Garden 6回・B Site 5回などB計15/18回とBの柱</li><li class="memo-arrow">→ Kyu（Fade）: 開幕B 16回（n=20）だが、中盤はB系11回・A系7回（n=18）とA側（A Site 4回・A Bath 3回）への稼働も多い。「B固定」は開幕時点に限定</li><li class="memo-arrow">→ Smoke（Yoru）: 開幕A 14回／B 5回（n=20）。中盤はA Site 4回・A Bath 4回とAシャワー側が中心</li><li class="memo-arrow">→ Boni（Hush）: 開幕A 10回／B 10回（n=20）と完全に均等。中盤もA/B両サイトに分散する撃ち合い主力（フラッガー）で、スキル使用データがないため「情報取り役」とは断定しない</li><li class="memo-arrow">→ ※ 図解はTactiValで後日追加</li></ul></div><div class="memo-block"><h3 class="memo-sub">攻撃の形（実測＋推論）</h3><ul class="memo-list"><li><strong>A本命の早期コンタクト型（実測）</strong></li><li class="memo-arrow">→ 主戦場はA 25ラウンド（14勝11敗）に対しB 16ラウンド（9勝7敗）。初動ファイトはAが70.6%（24/34回）で、初動キル時刻の中央値は残り83秒（n=39）と開始16〜17秒の早期コンタクト型</li><li><strong>開幕配置は実測不可（推論）</strong></li><li class="memo-arrow">→ 放送ミニマップの仕様で攻撃側の選手アイコンが表示されず、選手単位の開幕配置は測定できない。中盤の配置エリア（YoruのA Bath 6回、Hush・ViperのA Short各5回、FadeのA Lobby 6回、ViperのB Fountain 8回など）から、Aショート／ランプ＋Aシャワーの早期圧力とBファウンテン側の広がりを組み合わせていると推測される。テレポーター運用は検出上1ラウンドのみで、攻撃の柱とは言えない</li></ul></div></div>
+        </section>
+
+        <section id="sec-default">
+          <h2 class="section-h2">2. デフォルト・セット（実測／推論）</h2>
+          <div class="memo-panel"><div class="memo-block"><h3 class="memo-sub">防衛デフォルト</h3><ul class="memo-list"><li><strong>基本形は「A3人守り」系（実測）</strong></li><li class="memo-arrow">→ 中盤セットアップ検出20ラウンド中、「A3人守り」系（A3 B2: 8ラウンド、A4 B1: 2ラウンド、A3 B1: 2ラウンド、A4: 1ラウンド）が13ラウンド（65.0%）で 10勝3敗（76.9%）。「B3人守り」系4ラウンドは1勝3敗（少数）、「守りデフォ（2-0-2 / 2-0-1）」3ラウンドは1勝2敗（少数）</li><li class="memo-arrow">→ 開幕（1:40）の軸は A=Brimstone固定・B=Viper+Fade、YoruがA寄り、HushがA/B完全均等（各10/20回）</li><li><strong>Hushの位置で切り替える2本柱（推論）</strong></li><li class="memo-arrow">→ 開幕の基本形は、Hushの位置で切り替える A3-B2（A: Brimstone+Yoru+Hush / B: Viper+Fade）と A2-B3（A: Brimstone+Yoru / B: Viper+Fade+Hush）と推測される。ただし中盤（1:30〜1:00）までにAへ3人以上寄せる形が最も機能している（上記13ラウンド）</li><li><strong>定位置（実測・中盤配置エリア）</strong></li><li class="memo-arrow">→ NiSMO（Brimstone）: A Site 9回・A Lamps 5回（A計17/17回）でA完全アンカー</li><li class="memo-arrow">→ zander（Viper）: B Garden 6回・B Site 5回・B Window 2回・B Hall 2回（B計15/18回）でB主軸</li><li class="memo-arrow">→ Kyu（Fade）: 開幕B 16/20回だが中盤はB系11回・A系7回（n=18）。A Site 4回・A Bath 3回とA側稼働が多い</li><li class="memo-arrow">→ Smoke（Yoru）: A Site 4回・A Bath 4回（A系10/15回）が中心、B Teleporter 2回</li><li class="memo-arrow">→ Boni（Hush）: B Site 4回・A Site 4回・A Tower 2回・A Bath 2回（n=16）と両サイト分散</li><li><strong>前詰めバリエーション（推論）</strong></li><li class="memo-arrow">→ 防衛の初動ファイトはA側で13/21回（61.9%）。Yoru・Fade・HushがA Bath周辺に現れることから、Aシャワー周辺で早期コンタクトを作る前詰めがあると推測される</li><li><strong>言えないこと</strong></li><li class="memo-arrow">→ 防衛30ラウンド中10ラウンドはセットアップ未検出で、4人以下検出のラウンドは未検出選手の位置が不明。具体的なスキルセットアップ（スモーク／カーテン／索敵）の配置はデータにない</li></ul></div><div class="memo-block"><h3 class="memo-sub">攻撃デフォルト</h3><ul class="memo-list"><li><strong>A側早期圧力が軸（実測＋推論）</strong></li><li class="memo-arrow">→ 【実測】初動ファイトはA 24回／B 10回（Aが70.6%、n=34）、初動キル中央値は残り83秒（n=39）。中盤セットアップ検出33ラウンドでは「A Short テイクデフォ」系7ラウンド、「B Fountain テイクデフォ」系6ラウンド、「A Lamps テイクデフォ」系5ラウンドが上位</li><li class="memo-arrow">→ 【実測】選手別配置エリアは Yoru=A Bath 6回（n=29）、Viper=B Fountain 8回・A Short 5回（n=28）、Brimstone=B Link 5回・B Short 4回・B Fountain 4回（n=27）、Fade=A Lobby 6回・B Fountain 5回（n=26）、Hush=A Short 5回・B Long 3回（n=24）</li><li class="memo-arrow">→ 【推論】開始10〜20秒の早い段階でAショート〜ランプ（Hush・Viper・Fade）とAシャワー（Yoru）からA側エリアを取りに行くデフォルトが軸。同時にBファウンテン／Bリンク側にも人数を置く両サイドへの広がりと、A5のような片サイド集中を使い分けていると見られる</li><li><strong>言えないこと</strong></li><li class="memo-arrow">→ 1:40時点の正確な5人配置、ラーク担当の有無、フェイクやテレポーターを用いたローテーション手順はデータから言えない</li></ul></div><div class="memo-block"><h3 class="memo-sub">攻撃セット（Aセット／Bセット／ポストプラント）</h3><ul class="memo-list"><li><strong>Aセットが主軸（実測＋推論）</strong></li><li class="memo-arrow">→ 【実測】主戦場Aは 14勝11敗（56.0%、25ラウンド）、A設置は 12勝4敗（75.0%、16ラウンド、設置到達率64.0%）。A Short／A Lamps経由で3〜5人をAに集める形（A5・A4・A3 B2など）が見られる</li><li class="memo-arrow">→ 【推論】Aショート・ランプの制圧＋YoruのA Bath圧力を起点にサイトへ押し込むのが本命の型。ULT検出不完全のため、ULT合わせの有無による差は断定しない</li><li><strong>Bセットは入りづらい（実測）</strong></li><li class="memo-arrow">→ 【実測】主戦場Bは 9勝7敗（56.3%、16ラウンド）だが、B設置は 5勝2敗（71.4%、7ラウンド・少数）で設置到達率43.8%とAより低い。B Fountain／B Long側に3〜4人を集める形が見られる</li><li class="memo-arrow">→ 【推論】BはAより設置に辿り着くハードルが高く、人数集中やULTを絡めるケースがある可能性があるが、サンプル少数かつULT検出不完全のため断定できない</li><li><strong>ポストプラント（実測＋推論）</strong></li><li class="memo-arrow">→ 【実測】設置ラウンド全体で 17勝6敗（73.9%、23ラウンド）。設置後ゾーン分布（延べ）は A: 28、B: 14、防衛側: 2。勝ち方の79.1%（34/43勝）が全滅決着</li><li class="memo-arrow">→ 【推論】設置サイト周辺に人数を保ち、撃ち合いで守り切る色が強い。細かな立ち位置（サイト内キープかメイン引きか）やスキル合わせはデータから言えない</li></ul></div><div class="memo-block"><h3 class="memo-sub">リテイクの型</h3><ul class="memo-list"><li><strong>勝率は互角（実測）</strong></li><li class="memo-arrow">→ 防衛時の設置許容は検出分14ラウンドで 7勝7敗（50.0%）。防衛の解除勝ちは6回（全43勝中）</li><li><strong>言えないこと</strong></li><li class="memo-arrow">→ リテイク時の残存人数、合流タイミング、取り返しルート、正確なULT運用はデータに含まれない。検出上はULTなし12ラウンド・Brimstone 2ラウンドだが、ULT検出が不完全なため「ULTを使わずにリテイクしている」とは断定できない</li></ul></div></div>
         </section>
 
         <section id="sec-atk">
-          <h2 class="section-h2 atk-h2">2. 攻撃側の戦術・タグ（Attack）</h2>
+          <h2 class="section-h2 atk-h2">3. 攻撃側の戦術・タグ（Attack）</h2>
       <section class="shape-section" id="atk-a" data-search="aエグゼキュート srb bind 攻撃 エクセキューション">
         <div class="shape-head">
           <div class="shape-head-left">
@@ -791,7 +795,7 @@
           </div>
           <div class="desc-box">
             <div class="box-label">戦術のポイント・説明</div>
-            <div class="desc-text">主戦場がAサイトになった攻撃ラウンドは25ラウンドで14勝11敗（56%）。A設置は16回で12勝4敗（75%）と、入ってしまえば取り切りは良い。件数ベースではAが本命寄り（主戦場A 25 vs B 16）。</div>
+            <div class="desc-text">主戦場がAサイトになった攻撃ラウンドは25ラウンドで14勝11敗（56.0%）。A設置は16回（主戦場Aの64.0%で設置到達）で12勝4敗（75.0%）。件数ベースではAが本命（主戦場A 25 vs B 16）で、初動ファイトもAが24/34回（70.6%）。</div>
           </div>
         </div>
         <div>
@@ -1446,7 +1450,7 @@
           </div>
           <div class="desc-box">
             <div class="box-label">戦術のポイント・説明</div>
-            <div class="desc-text">主戦場がBサイトになった攻撃ラウンドは16ラウンドで9勝7敗（56%）。B設置は7回で5勝2敗（71%）。Aと勝率は互角で、相手の配置次第で使い分ける二択になっている。</div>
+            <div class="desc-text">主戦場がBサイトになった攻撃ラウンドは16ラウンドで9勝7敗（56.3%）。ただしB設置は7回（設置到達率43.8%とAより低い）で5勝2敗（71.4%・少数）。Bでは設置せずキルで取り切るラウンド（非設置4勝5敗・少数）も一定数ある。</div>
           </div>
         </div>
         <div>
@@ -1860,14 +1864,14 @@
           </div></div>
         </details>
       </section>
-      <section class="shape-section" id="atk-rush" data-search="ラッシュ（高速ヒット） srb bind 攻撃 エクセキューション">
+      <section class="shape-section" id="atk-ult" data-search="ult使用ラウンド（検出分） srb bind 攻撃 エクセキューション">
         <div class="shape-head">
           <div class="shape-head-left">
             <span class="dads-badge badge-atk">攻撃</span>
             <span class="dads-badge badge-neutral">エクセキューション</span>
-            <h3>ラッシュ（高速ヒット）</h3>
+            <h3>ULT使用ラウンド（検出分）</h3>
           </div>
-          <div class="shape-stats">採用 2 ラウンド ／ 2勝0敗（勝率 100.0%）</div>
+          <div class="shape-stats">採用 10 ラウンド ／ 6勝4敗（勝率 60.0%）</div>
         </div>
         <div class="shape-overview">
           <div class="tactival-box">
@@ -1876,82 +1880,7 @@
           </div>
           <div class="desc-box">
             <div class="box-label">戦術のポイント・説明</div>
-            <div class="desc-text">vreplayの勝因判定で「ラッシュ」とされた攻撃ラウンドは2ラウンドのみで全勝。バインドでは速攻は基本使わない構成で、テレポーターと情報取りを使った組み立てが中心。</div>
-          </div>
-        </div>
-        <div>
-          <h4 style="margin:0 0 10px;font-size:14px;">代表的なラウンド（実戦例）</h4>
-          <div class="ex-grid">
-    <article class="ex-card">
-      <div class="ex-head">
-        <div class="ex-title">
-          <span class="dads-badge badge-atk">攻撃</span>
-          <strong>R07</strong>
-          <span class="dads-badge badge-win">WIN（全滅）</span>
-          <span class="dads-badge badge-neutral">フルバイ</span>
-        </div>
-        <div class="ex-meta">Kickoff NA Qualifier Swiss R1 vs Xora Esports（最終 13-8）／ このラウンド開始時点 4-2</div>
-      </div>
-      <div class="ex-body">
-        <div class="ex-media">
-          <img src="gifs/791684_R07.gif" loading="lazy" alt="R7" onclick="openImgModal(this.src, '791684_R07')">
-          <a class="dads-btn-vod" href="https://youtu.be/IJTPUSfFSg0?t=9330" target="_blank" rel="noopener">▶ YouTube（このラウンド）</a>
-        </div>
-        <div>
-          <dl class="phase-dl">
-            <div><dt>序盤</dt><dd>FB獲得：zander（ファントム）</dd></div>
-            <div><dt>中盤・勝因</dt><dd>ポストプラント成功：設置後に全滅（設置 0:25 経過、設置後 1 キル）／ラッシュ：開始 0:25 で設置／Aエントリー成功：A で先制してそのまま A に設置／初動Aファイト勝ち：zander→Freshie（0:12 経過・ファントム・A）</dd></div>
-            <div><dt>エクセキューション</dt><dd>主戦場A／A設置（残り0:25）</dd></div>
-            <div><dt>ポストプラント</dt><dd>A設置 → 設置後に全滅させて勝利</dd></div>
-          </dl>
-        </div>
-      </div>
-    </article>
-    <article class="ex-card">
-      <div class="ex-head">
-        <div class="ex-title">
-          <span class="dads-badge badge-atk">攻撃</span>
-          <strong>R04</strong>
-          <span class="dads-badge badge-win">WIN（爆破）</span>
-          <span class="dads-badge badge-neutral">フルバイ</span>
-        </div>
-        <div class="ex-meta">Kickoff NA Qualifier Playoffs LR1 vs Wildcard（最終 13-3）／ このラウンド開始時点 2-1</div>
-      </div>
-      <div class="ex-body">
-        <div class="ex-media">
-          <img src="gifs/793744_R04.gif" loading="lazy" alt="R4" onclick="openImgModal(this.src, '793744_R04')">
-          <a class="dads-btn-vod" href="https://youtu.be/TZ0sKQWK6r4?t=17890" target="_blank" rel="noopener">▶ YouTube（このラウンド）</a>
-        </div>
-        <div>
-          <dl class="phase-dl">
-            <div><dt>序盤</dt><dd>FB獲得：Boni（ヴァンダル）</dd></div>
-            <div><dt>中盤・勝因</dt><dd>ポストプラント成功：爆破（設置 0:33 経過、設置後 1 キル）／ラッシュ：開始 20 秒で 3 キル／初動Aファイト勝ち：Boni→nerve（0:17 経過・ヴァンダル・A）</dd></div>
-            <div><dt>エクセキューション</dt><dd>主戦場B／B設置（残り0:33）</dd></div>
-            <div><dt>ポストプラント</dt><dd>B設置 → 爆破まで守り切った</dd></div>
-          </dl>
-        </div>
-      </div>
-    </article>
-          </div>
-        </div>
-      </section>
-      <section class="shape-section" id="atk-ult" data-search="ult合わせの攻め srb bind 攻撃 エクセキューション">
-        <div class="shape-head">
-          <div class="shape-head-left">
-            <span class="dads-badge badge-atk">攻撃</span>
-            <span class="dads-badge badge-neutral">エクセキューション</span>
-            <h3>ULT合わせの攻め</h3>
-          </div>
-          <div class="shape-stats">採用 7 ラウンド ／ 6勝1敗（勝率 85.7%）</div>
-        </div>
-        <div class="shape-overview">
-          <div class="tactival-box">
-            <div class="box-label">TactiVal 図解</div>
-            <div class="tactival-placeholder">TactiVal 画像未登録（図解は後日追加）</div>
-          </div>
-          <div class="desc-box">
-            <div class="box-label">戦術のポイント・説明</div>
-            <div class="desc-text">vreplayの勝因判定にULTの使用が含まれる攻撃ラウンドは7ラウンドで6勝1敗（86%）。NiSMO（Brimstone）とBoni（Hush）のULTを重ねるラウンドの取り切りが良い。</div>
+            <div class="desc-text">攻撃でULT使用が検出されたラウンドは10ラウンドで6勝4敗（60.0%）。ULT検出は不完全（Fade・Hush各1回のみ検出、Yoruの重複検出あり）のため参考値で、ULT運用の型は本データからは断定できない。旧版の「ULT合わせ7ラウンド6勝1敗」は勝因タグ（勝ったラウンドに事後付与）で集計した見かけの数字だったため、実イベント定義に修正した。</div>
           </div>
         </div>
         <div>
@@ -1978,6 +1907,31 @@
             <div><dt>中盤・勝因</dt><dd>ポストプラント成功：設置後に全滅（設置 1:26 経過、設置後 1 キル）／Aエントリー成功：A で先制してそのまま A に設置／初動Aファイト勝ち：Smoke→Hasagi（0:22 経過・ヴァンダル・A）／ULTで攻め切り：右1 の ULT</dd></div>
             <div><dt>エクセキューション</dt><dd>主戦場A／A設置（残り1:26）</dd></div>
             <div><dt>ポストプラント</dt><dd>A設置 → 設置後に全滅させて勝利</dd></div>
+          </dl>
+        </div>
+      </div>
+    </article>
+    <article class="ex-card">
+      <div class="ex-head">
+        <div class="ex-title">
+          <span class="dads-badge badge-atk">攻撃</span>
+          <strong>R06</strong>
+          <span class="dads-badge badge-lose">LOSE（全滅）</span>
+          <span class="dads-badge badge-neutral">フルバイ</span>
+        </div>
+        <div class="ex-meta">Kickoff NA Qualifier Swiss R1 vs Xora Esports（最終 13-8）／ このラウンド開始時点 4-1</div>
+      </div>
+      <div class="ex-body">
+        <div class="ex-media">
+          <img src="gifs/791684_R06.gif" loading="lazy" alt="R6" onclick="openImgModal(this.src, '791684_R06')">
+          <a class="dads-btn-vod" href="https://youtu.be/IJTPUSfFSg0?t=9203" target="_blank" rel="noopener">▶ YouTube（このラウンド）</a>
+        </div>
+        <div>
+          <dl class="phase-dl">
+            <div><dt>序盤</dt><dd>FB献上（相手の先制キル）</dd></div>
+            <div><dt>中盤・勝因</dt><dd>リテイク：設置後に全滅（設置後 1 キル）／エコ勝ち：装備で劣る側が勝利／初動Aファイト勝ち：Dillon→zander（0:14 経過・シェリフ・A）</dd></div>
+            <div><dt>エクセキューション</dt><dd>主戦場B／B設置（残り1:26）</dd></div>
+            <div><dt>ポストプラント</dt><dd>B設置 → 設置後に全滅して敗北</dd></div>
           </dl>
         </div>
       </div>
@@ -2036,6 +1990,31 @@
       <div class="ex-head">
         <div class="ex-title">
           <span class="dads-badge badge-atk">攻撃</span>
+          <strong>R11</strong>
+          <span class="dads-badge badge-lose">LOSE（時間切れ）</span>
+          <span class="dads-badge badge-neutral">フルバイ</span>
+        </div>
+        <div class="ex-meta">Kickoff NA Qualifier Playoffs LR1 vs Wildcard（最終 13-3）／ このラウンド開始時点 8-2</div>
+      </div>
+      <div class="ex-body">
+        <div class="ex-media">
+          <img src="gifs/793744_R11.gif" loading="lazy" alt="R11" onclick="openImgModal(this.src, '793744_R11')">
+          <a class="dads-btn-vod" href="https://youtu.be/TZ0sKQWK6r4?t=18802" target="_blank" rel="noopener">▶ YouTube（このラウンド）</a>
+        </div>
+        <div>
+          <dl class="phase-dl">
+            <div><dt>序盤</dt><dd>FB献上（相手の先制キル）</dd></div>
+            <div><dt>中盤・勝因</dt><dd>1ピック：zerona→zander（0:22 経過・ファントム）／時間切れまで守り切り：設置させずに時間切れ</dd></div>
+            <div><dt>エクセキューション</dt><dd>主戦場B／設置なし</dd></div>
+            <div><dt>ポストプラント</dt><dd>設置なし（設置前に決着）</dd></div>
+          </dl>
+        </div>
+      </div>
+    </article>
+    <article class="ex-card">
+      <div class="ex-head">
+        <div class="ex-title">
+          <span class="dads-badge badge-atk">攻撃</span>
           <strong>R04</strong>
           <span class="dads-badge badge-win">WIN（全滅）</span>
           <span class="dads-badge badge-neutral">エコ</span>
@@ -2057,27 +2036,32 @@
         </div>
       </div>
     </article>
+          </div>
+        </div>
+        <details class="dads-accordion">
+          <summary>その他の該当ラウンド（4 件）をすべて表示</summary>
+          <div class="accordion-body"><div class="ex-grid">
     <article class="ex-card">
       <div class="ex-head">
         <div class="ex-title">
           <span class="dads-badge badge-atk">攻撃</span>
-          <strong>R06</strong>
+          <strong>R08</strong>
           <span class="dads-badge badge-lose">LOSE（全滅）</span>
-          <span class="dads-badge badge-neutral">ハーフバイ</span>
+          <span class="dads-badge badge-neutral">エコ</span>
         </div>
-        <div class="ex-meta">Kickoff NA Qualifier Playoffs LBF vs ENVY（最終 4-13）／ このラウンド開始時点 1-4</div>
+        <div class="ex-meta">Kickoff NA Qualifier Playoffs LBF vs ENVY（最終 4-13）／ このラウンド開始時点 1-6</div>
       </div>
       <div class="ex-body">
         <div class="ex-media">
-          <img src="gifs/793748_R06.gif" loading="lazy" alt="R6" onclick="openImgModal(this.src, '793748_R06')">
-          <a class="dads-btn-vod" href="https://youtu.be/gYPV6JA94I4?t=3488" target="_blank" rel="noopener">▶ YouTube（このラウンド）</a>
+          <img src="gifs/793748_R08.gif" loading="lazy" alt="R8" onclick="openImgModal(this.src, '793748_R08')">
+          <a class="dads-btn-vod" href="https://youtu.be/gYPV6JA94I4?t=3689" target="_blank" rel="noopener">▶ YouTube（このラウンド）</a>
         </div>
         <div>
           <dl class="phase-dl">
             <div><dt>序盤</dt><dd>FB献上（相手の先制キル）</dd></div>
-            <div><dt>中盤・勝因</dt><dd>ULTリテイク：設置後に Viper の ULT／リテイク：設置後に全滅（設置後 2 キル）／オペレーターで1ピック：ion→Smoke（0:17 経過・オペレーター・A）／初動Aファイト勝ち：ion→Smoke（0:17 経過・オペレーター・A）／マルチキル：v1c が 3 キル</dd></div>
-            <div><dt>エクセキューション</dt><dd>主戦場B／B設置（残り1:26）</dd></div>
-            <div><dt>ポストプラント</dt><dd>B設置 → 設置後に全滅して敗北</dd></div>
+            <div><dt>中盤・勝因</dt><dd>初動Aファイト勝ち：ion→Boni（0:27 経過・ファントム・A）／設置させずに守り勝ち：設置前に全員を倒す／アンチエコ：装備の差を活かして勝利</dd></div>
+            <div><dt>エクセキューション</dt><dd>主戦場A／設置なし</dd></div>
+            <div><dt>ポストプラント</dt><dd>設置なし（設置前に決着）</dd></div>
           </dl>
         </div>
       </div>
@@ -2107,11 +2091,6 @@
         </div>
       </div>
     </article>
-          </div>
-        </div>
-        <details class="dads-accordion">
-          <summary>その他の該当ラウンド（1 件）をすべて表示</summary>
-          <div class="accordion-body"><div class="ex-grid">
     <article class="ex-card">
       <div class="ex-head">
         <div class="ex-title">
@@ -2137,6 +2116,31 @@
         </div>
       </div>
     </article>
+    <article class="ex-card">
+      <div class="ex-head">
+        <div class="ex-title">
+          <span class="dads-badge badge-atk">攻撃</span>
+          <strong>R19</strong>
+          <span class="dads-badge badge-lose">LOSE（時間切れ）</span>
+          <span class="dads-badge badge-neutral">フルバイ</span>
+        </div>
+        <div class="ex-meta">Kickoff NA Qualifier Playoffs GF vs YFP（最終 13-8）／ このラウンド開始時点 11-7</div>
+      </div>
+      <div class="ex-body">
+        <div class="ex-media">
+          <img src="gifs/793742_R19.gif" loading="lazy" alt="R19" onclick="openImgModal(this.src, '793742_R19')">
+          <a class="dads-btn-vod" href="https://youtu.be/rarg26orGHU?t=17407" target="_blank" rel="noopener">▶ YouTube（このラウンド）</a>
+        </div>
+        <div>
+          <dl class="phase-dl">
+            <div><dt>序盤</dt><dd>FB記録なし（vreplay未検出）</dd></div>
+            <div><dt>中盤・勝因</dt><dd>時間切れまで守り切り：設置させずに時間切れ</dd></div>
+            <div><dt>エクセキューション</dt><dd>主戦場A／設置なし</dd></div>
+            <div><dt>ポストプラント</dt><dd>設置なし（設置前に決着）</dd></div>
+          </dl>
+        </div>
+      </div>
+    </article>
           </div></div>
         </details>
       </section>
@@ -2156,7 +2160,7 @@
           </div>
           <div class="desc-box">
             <div class="box-label">戦術のポイント・説明</div>
-            <div class="desc-text">設置まで持っていった攻撃ラウンド全件（検出分）。設置ラウンドは23ラウンドで17勝6敗（74%）。A設置12勝4敗／B設置5勝2敗と両サイトで守り切れる。</div>
+            <div class="desc-text">設置まで持っていった攻撃ラウンド全件（検出分）。設置ラウンドは23ラウンドで17勝6敗（73.9%）。A設置12勝4敗（75.0%）／B設置5勝2敗（71.4%・7ラウンドと少数）。勝敗の分岐点は設置後の守りだけでなく、設置到達そのもの（攻撃45ラウンド中23ラウンド・51.1%）にある。</div>
           </div>
         </div>
         <div>
@@ -2748,7 +2752,7 @@
         </section>
 
         <section id="sec-def">
-          <h2 class="section-h2 def-h2">3. 防衛側の戦術（Defense）</h2>
+          <h2 class="section-h2 def-h2">4. 防衛側の戦術（Defense）</h2>
       <section class="shape-section" id="def-a" data-search="a防衛 srb bind 防衛 サイト防衛">
         <div class="shape-head">
           <div class="shape-head-left">
@@ -2765,7 +2769,7 @@
           </div>
           <div class="desc-box">
             <div class="box-label">戦術のポイント・説明</div>
-            <div class="desc-text">主戦場がAサイトになった防衛ラウンドは18ラウンドで12勝6敗（67%）。AアンカーはNiSMO（Brimstone）でほぼ完全固定（検出21回中20回がA）という珍しいまでの固定配置。</div>
+            <div class="desc-text">主戦場がAサイトになった防衛ラウンドは18ラウンドで12勝6敗（66.7%）。AアンカーはNiSMO（Brimstone）でほぼ完全固定（1:40検出21回中20回がA）。中盤セットアップ検出20ラウンド中「A3人守り」系が13ラウンド（10勝3敗・76.9%）と、Aに人数を寄せる形が最も機能している。</div>
           </div>
         </div>
         <div>
@@ -3245,7 +3249,7 @@
           </div>
           <div class="desc-box">
             <div class="box-label">戦術のポイント・説明</div>
-            <div class="desc-text">主戦場がBサイトになった防衛ラウンドは6ラウンドで3勝3敗。Bはzander（Viper）とKyu（Fade）の2人アンカーだが、相手がBに寄せる件数自体が少なく、多くはリテイクで処理している。</div>
+            <div class="desc-text">主戦場がBサイトになった防衛ラウンドは6ラウンドで3勝3敗（50.0%・少数）。Bはzander（Viper）とKyu（Fade）が開幕B寄りだが、Kyuは中盤にA側へ稼働することも多い（中盤配置A系7/18回）。「B3人守り」系は4ラウンドで1勝3敗（少数）と苦戦している。</div>
           </div>
         </div>
         <div>
@@ -3404,14 +3408,14 @@
           </div>
         </div>
       </section>
-      <section class="shape-section" id="def-retake" data-search="リテイク srb bind 防衛 リテイク">
+      <section class="shape-section" id="def-retake" data-search="リテイク（設置許容ラウンド） srb bind 防衛 リテイク">
         <div class="shape-head">
           <div class="shape-head-left">
             <span class="dads-badge badge-def">防衛</span>
             <span class="dads-badge badge-neutral">リテイク</span>
-            <h3>リテイク</h3>
+            <h3>リテイク（設置許容ラウンド）</h3>
           </div>
-          <div class="shape-stats">採用 8 ラウンド ／ 8勝0敗（勝率 100.0%）</div>
+          <div class="shape-stats">採用 14 ラウンド ／ 7勝7敗（勝率 50.0%）</div>
         </div>
         <div class="shape-overview">
           <div class="tactival-box">
@@ -3420,7 +3424,7 @@
           </div>
           <div class="desc-box">
             <div class="box-label">戦術のポイント・説明</div>
-            <div class="desc-text">vreplayの勝因判定で「リテイク」とされた防衛ラウンドは8ラウンドあり、全勝（8勝0敗）。アビス（13戦全勝）と合わせて、このチームのリテイクは大会通じて無敗だった。</div>
+            <div class="desc-text">防衛で設置を許したラウンドは検出分14ラウンドで7勝7敗（50.0%）。リテイク自体は互角にとどまり、設置させずに止め切れるかが鍵。旧版の「リテイク8ラウンド全勝」は勝因タグ（勝ったラウンドに事後付与）で集計した見かけの数字だったため、実イベント定義に修正した。リテイク時の残存人数・合流ルート・ULT運用はデータに含まれず断定できない（ULT検出も不完全）。</div>
           </div>
         </div>
         <div>
@@ -3455,6 +3459,81 @@
       <div class="ex-head">
         <div class="ex-title">
           <span class="dads-badge badge-def">防衛</span>
+          <strong>R15</strong>
+          <span class="dads-badge badge-lose">LOSE（爆破）</span>
+          <span class="dads-badge badge-neutral">ハーフバイ</span>
+        </div>
+        <div class="ex-meta">Kickoff NA Qualifier Swiss R1 vs Xora Esports（最終 13-8）／ このラウンド開始時点 10-4</div>
+      </div>
+      <div class="ex-body">
+        <div class="ex-media">
+          <img src="gifs/791684_R15.gif" loading="lazy" alt="R15" onclick="openImgModal(this.src, '791684_R15')">
+          <a class="dads-btn-vod" href="https://youtu.be/IJTPUSfFSg0?t=10257" target="_blank" rel="noopener">▶ YouTube（このラウンド）</a>
+        </div>
+        <div>
+          <dl class="phase-dl">
+            <div><dt>序盤</dt><dd>FB献上（相手の先制キル）</dd></div>
+            <div><dt>中盤・勝因</dt><dd>ポストプラント成功：爆破（設置 0:32 経過、設置後 4 キル）／Aエントリー成功：A で先制してそのまま A に設置／初動Aファイト勝ち：Dillon→NiSMO（0:35 経過・ファントム・A）</dd></div>
+            <div><dt>エクセキューション</dt><dd>主戦場Aで交戦</dd></div>
+            <div><dt>ポストプラント</dt><dd>相手の設置を爆破されて敗北</dd></div>
+          </dl>
+        </div>
+      </div>
+    </article>
+    <article class="ex-card">
+      <div class="ex-head">
+        <div class="ex-title">
+          <span class="dads-badge badge-def">防衛</span>
+          <strong>R16</strong>
+          <span class="dads-badge badge-lose">LOSE（爆破）</span>
+          <span class="dads-badge badge-neutral">フルバイ</span>
+        </div>
+        <div class="ex-meta">Kickoff NA Qualifier Swiss R1 vs Xora Esports（最終 13-8）／ このラウンド開始時点 10-5</div>
+      </div>
+      <div class="ex-body">
+        <div class="ex-media">
+          <img src="gifs/791684_R16.gif" loading="lazy" alt="R16" onclick="openImgModal(this.src, '791684_R16')">
+          <a class="dads-btn-vod" href="https://youtu.be/IJTPUSfFSg0?t=10370" target="_blank" rel="noopener">▶ YouTube（このラウンド）</a>
+        </div>
+        <div>
+          <dl class="phase-dl">
+            <div><dt>序盤</dt><dd>FB獲得：NiSMO（ファントム）</dd></div>
+            <div><dt>中盤・勝因</dt><dd>クラッチ：flux が 1v2 を制する／ポストプラント成功：爆破（設置 1:25 経過、設置後 3 キル）／先制されて逆転：NiSMO→Dillon（0:55 経過・ファントム）／トレード勝ち：倒されても 2 回すぐに倒し返す／ULTで攻め切り：Skye の ULT</dd></div>
+            <div><dt>エクセキューション</dt><dd>主戦場Aで交戦</dd></div>
+            <div><dt>ポストプラント</dt><dd>相手の設置を爆破されて敗北</dd></div>
+          </dl>
+        </div>
+      </div>
+    </article>
+    <article class="ex-card">
+      <div class="ex-head">
+        <div class="ex-title">
+          <span class="dads-badge badge-def">防衛</span>
+          <strong>R17</strong>
+          <span class="dads-badge badge-lose">LOSE（爆破）</span>
+          <span class="dads-badge badge-neutral">ハーフバイ</span>
+        </div>
+        <div class="ex-meta">Kickoff NA Qualifier Swiss R1 vs Xora Esports（最終 13-8）／ このラウンド開始時点 10-6</div>
+      </div>
+      <div class="ex-body">
+        <div class="ex-media">
+          <img src="gifs/791684_R17.gif" loading="lazy" alt="R17" onclick="openImgModal(this.src, '791684_R17')">
+          <a class="dads-btn-vod" href="https://youtu.be/IJTPUSfFSg0?t=10536" target="_blank" rel="noopener">▶ YouTube（このラウンド）</a>
+        </div>
+        <div>
+          <dl class="phase-dl">
+            <div><dt>序盤</dt><dd>FB献上（相手の先制キル）</dd></div>
+            <div><dt>中盤・勝因</dt><dd>ポストプラント成功：爆破（設置 0:50 経過、設置後 0 キル）／Bエントリー成功：B で先制してそのまま B に設置／初動Bファイト勝ち：Dillon→Smoke（0:06 経過・ヴァンダル・B）／マルチキル：Dillon が 3 キル</dd></div>
+            <div><dt>エクセキューション</dt><dd>主戦場Bで交戦</dd></div>
+            <div><dt>ポストプラント</dt><dd>相手の設置を爆破されて敗北</dd></div>
+          </dl>
+        </div>
+      </div>
+    </article>
+    <article class="ex-card">
+      <div class="ex-head">
+        <div class="ex-title">
+          <span class="dads-badge badge-def">防衛</span>
           <strong>R18</strong>
           <span class="dads-badge badge-win">WIN（全滅）</span>
           <span class="dads-badge badge-neutral">フルバイ</span>
@@ -3476,6 +3555,36 @@
         </div>
       </div>
     </article>
+    <article class="ex-card">
+      <div class="ex-head">
+        <div class="ex-title">
+          <span class="dads-badge badge-def">防衛</span>
+          <strong>R19</strong>
+          <span class="dads-badge badge-lose">LOSE（爆破）</span>
+          <span class="dads-badge badge-neutral">フルバイ</span>
+        </div>
+        <div class="ex-meta">Kickoff NA Qualifier Swiss R1 vs Xora Esports（最終 13-8）／ このラウンド開始時点 11-7</div>
+      </div>
+      <div class="ex-body">
+        <div class="ex-media">
+          <img src="gifs/791684_R19.gif" loading="lazy" alt="R19" onclick="openImgModal(this.src, '791684_R19')">
+          <a class="dads-btn-vod" href="https://youtu.be/IJTPUSfFSg0?t=10920" target="_blank" rel="noopener">▶ YouTube（このラウンド）</a>
+        </div>
+        <div>
+          <dl class="phase-dl">
+            <div><dt>序盤</dt><dd>FB獲得：NiSMO（ファントム）</dd></div>
+            <div><dt>中盤・勝因</dt><dd>ポストプラント成功：爆破（設置 1:00 経過、設置後 2 キル）／初動Aファイト負けから逆転：NiSMO→Hasagi（0:27 経過・ファントム・A）／マルチキル：Dillon が 3 キル／ULTで攻め切り：Viper の ULT</dd></div>
+            <div><dt>エクセキューション</dt><dd>主戦場Aで交戦</dd></div>
+            <div><dt>ポストプラント</dt><dd>相手の設置を爆破されて敗北</dd></div>
+          </dl>
+        </div>
+      </div>
+    </article>
+          </div>
+        </div>
+        <details class="dads-accordion">
+          <summary>その他の該当ラウンド（8 件）をすべて表示</summary>
+          <div class="accordion-body"><div class="ex-grid">
     <article class="ex-card">
       <div class="ex-head">
         <div class="ex-title">
@@ -3555,6 +3664,81 @@
       <div class="ex-head">
         <div class="ex-title">
           <span class="dads-badge badge-def">防衛</span>
+          <strong>R13</strong>
+          <span class="dads-badge badge-lose">LOSE（全滅）</span>
+          <span class="dads-badge badge-neutral">ピストル</span>
+        </div>
+        <div class="ex-meta">Kickoff NA Qualifier Playoffs LBF vs ENVY（最終 4-13）／ このラウンド開始時点 3-9</div>
+      </div>
+      <div class="ex-body">
+        <div class="ex-media">
+          <img src="gifs/793748_R13.gif" loading="lazy" alt="R13" onclick="openImgModal(this.src, '793748_R13')">
+          <a class="dads-btn-vod" href="https://youtu.be/gYPV6JA94I4?t=4381" target="_blank" rel="noopener">▶ YouTube（このラウンド）</a>
+        </div>
+        <div>
+          <dl class="phase-dl">
+            <div><dt>序盤</dt><dd>FB献上（相手の先制キル）</dd></div>
+            <div><dt>中盤・勝因</dt><dd>ポストプラント成功：設置後に全滅（設置 0:54 経過、設置後 1 キル）／初動Aファイト勝ち：exa→Kyu（0:13 経過・シェリフ・A）／ピストル：ピストルラウンド</dd></div>
+            <div><dt>エクセキューション</dt><dd>主戦場Bで交戦</dd></div>
+            <div><dt>ポストプラント</dt><dd>設置前後に全滅して敗北</dd></div>
+          </dl>
+        </div>
+      </div>
+    </article>
+    <article class="ex-card">
+      <div class="ex-head">
+        <div class="ex-title">
+          <span class="dads-badge badge-def">防衛</span>
+          <strong>R16</strong>
+          <span class="dads-badge badge-lose">LOSE（全滅）</span>
+          <span class="dads-badge badge-neutral">フルバイ</span>
+        </div>
+        <div class="ex-meta">Kickoff NA Qualifier Playoffs LBF vs ENVY（最終 4-13）／ このラウンド開始時点 4-11</div>
+      </div>
+      <div class="ex-body">
+        <div class="ex-media">
+          <img src="gifs/793748_R16.gif" loading="lazy" alt="R16" onclick="openImgModal(this.src, '793748_R16')">
+          <a class="dads-btn-vod" href="https://youtu.be/gYPV6JA94I4?t=4661" target="_blank" rel="noopener">▶ YouTube（このラウンド）</a>
+        </div>
+        <div>
+          <dl class="phase-dl">
+            <div><dt>序盤</dt><dd>FB献上（相手の先制キル）</dd></div>
+            <div><dt>中盤・勝因</dt><dd>ポストプラント成功：設置後に全滅（設置 0:58 経過、設置後 3 キル）／初動Bファイト勝ち：ion→zander（0:16 経過・ファントム・B）／ULTで攻め切り：Hush の ULT</dd></div>
+            <div><dt>エクセキューション</dt><dd>主戦場Aで交戦</dd></div>
+            <div><dt>ポストプラント</dt><dd>設置前後に全滅して敗北</dd></div>
+          </dl>
+        </div>
+      </div>
+    </article>
+    <article class="ex-card">
+      <div class="ex-head">
+        <div class="ex-title">
+          <span class="dads-badge badge-def">防衛</span>
+          <strong>R17</strong>
+          <span class="dads-badge badge-lose">LOSE（全滅）</span>
+          <span class="dads-badge badge-neutral">ハーフバイ</span>
+        </div>
+        <div class="ex-meta">Kickoff NA Qualifier Playoffs LBF vs ENVY（最終 4-13）／ このラウンド開始時点 4-12</div>
+      </div>
+      <div class="ex-body">
+        <div class="ex-media">
+          <img src="gifs/793748_R17.gif" loading="lazy" alt="R17" onclick="openImgModal(this.src, '793748_R17')">
+          <a class="dads-btn-vod" href="https://youtu.be/gYPV6JA94I4?t=4790" target="_blank" rel="noopener">▶ YouTube（このラウンド）</a>
+        </div>
+        <div>
+          <dl class="phase-dl">
+            <div><dt>序盤</dt><dd>FB献上（相手の先制キル）</dd></div>
+            <div><dt>中盤・勝因</dt><dd>ポストプラント成功：設置後に全滅（設置 0:26 経過、設置後 1 キル）／ラッシュ：開始 20 秒で 3 キル／Aエントリー成功：A で先制してそのまま A に設置／初動Aファイト勝ち：?→Boni（0:08 経過・ファントム・A）</dd></div>
+            <div><dt>エクセキューション</dt><dd>主戦場Aで交戦</dd></div>
+            <div><dt>ポストプラント</dt><dd>設置前後に全滅して敗北</dd></div>
+          </dl>
+        </div>
+      </div>
+    </article>
+    <article class="ex-card">
+      <div class="ex-head">
+        <div class="ex-title">
+          <span class="dads-badge badge-def">防衛</span>
           <strong>R02</strong>
           <span class="dads-badge badge-win">WIN（解除）</span>
           <span class="dads-badge badge-neutral">エコ</span>
@@ -3571,36 +3755,6 @@
             <div><dt>序盤</dt><dd>FB記録なし（vreplay未検出）</dd></div>
             <div><dt>中盤・勝因</dt><dd>リテイク：解除／エコ勝ち：装備で劣る側が勝利</dd></div>
             <div><dt>エクセキューション</dt><dd>主戦場Aで交戦</dd></div>
-            <div><dt>ポストプラント</dt><dd>相手の設置を解除して勝利</dd></div>
-          </dl>
-        </div>
-      </div>
-    </article>
-          </div>
-        </div>
-        <details class="dads-accordion">
-          <summary>その他の該当ラウンド（2 件）をすべて表示</summary>
-          <div class="accordion-body"><div class="ex-grid">
-    <article class="ex-card">
-      <div class="ex-head">
-        <div class="ex-title">
-          <span class="dads-badge badge-def">防衛</span>
-          <strong>R03</strong>
-          <span class="dads-badge badge-win">WIN（解除）</span>
-          <span class="dads-badge badge-neutral">フルバイ</span>
-        </div>
-        <div class="ex-meta">Kickoff NA Qualifier Playoffs GF vs YFP（最終 13-8）／ このラウンド開始時点 1-1</div>
-      </div>
-      <div class="ex-body">
-        <div class="ex-media">
-          <img src="gifs/793742_R03.gif" loading="lazy" alt="R3" onclick="openImgModal(this.src, '793742_R03')">
-          <a class="dads-btn-vod" href="https://youtu.be/rarg26orGHU?t=15532" target="_blank" rel="noopener">▶ YouTube（このラウンド）</a>
-        </div>
-        <div>
-          <dl class="phase-dl">
-            <div><dt>序盤</dt><dd>FB記録なし（vreplay未検出）</dd></div>
-            <div><dt>中盤・勝因</dt><dd>リテイク：解除／アンチエコ：装備の差を活かして勝利</dd></div>
-            <div><dt>エクセキューション</dt><dd>主戦場不明で交戦</dd></div>
             <div><dt>ポストプラント</dt><dd>相手の設置を解除して勝利</dd></div>
           </dl>
         </div>
@@ -3637,9 +3791,34 @@
         </section>
 
         <section id="sec-gallery">
-          <h2 class="section-h2">全ラウンド記録（型セクション未掲載の 9 ラウンド）</h2>
+          <h2 class="section-h2">全ラウンド記録（型セクション未掲載の 10 ラウンド）</h2>
           <p style="color:var(--dads-text-muted);font-size:13.5px;">型セクションに紐づかなかった残り全ラウンドのGIFと展開メモ（vreplayの勝因判定）です。全75ラウンド分がこのページのどこかに必ず載っています。</p>
           <div class="ex-grid">
+    <article class="ex-card">
+      <div class="ex-head">
+        <div class="ex-title">
+          <span class="dads-badge badge-def">防衛</span>
+          <strong>R03</strong>
+          <span class="dads-badge badge-win">WIN（解除）</span>
+          <span class="dads-badge badge-neutral">フルバイ</span>
+        </div>
+        <div class="ex-meta">Kickoff NA Qualifier Playoffs GF vs YFP（最終 13-8）／ このラウンド開始時点 1-1</div>
+      </div>
+      <div class="ex-body">
+        <div class="ex-media">
+          <img src="gifs/793742_R03.gif" loading="lazy" alt="R3" onclick="openImgModal(this.src, '793742_R03')">
+          <a class="dads-btn-vod" href="https://youtu.be/rarg26orGHU?t=15532" target="_blank" rel="noopener">▶ YouTube（このラウンド）</a>
+        </div>
+        <div>
+          <dl class="phase-dl">
+            <div><dt>序盤</dt><dd>FB記録なし（vreplay未検出）</dd></div>
+            <div><dt>中盤・勝因</dt><dd>リテイク：解除／アンチエコ：装備の差を活かして勝利</dd></div>
+            <div><dt>エクセキューション</dt><dd>主戦場不明で交戦</dd></div>
+            <div><dt>ポストプラント</dt><dd>相手の設置を解除して勝利</dd></div>
+          </dl>
+        </div>
+      </div>
+    </article>
     <article class="ex-card">
       <div class="ex-head">
         <div class="ex-title">
@@ -3869,7 +4048,7 @@
         </section>
 
         <section id="sec-appendix">
-          <h2 class="section-h2">4. 全ラウンド索引</h2>
+          <h2 class="section-h2">5. 全ラウンド索引</h2>
           <div class="dads-table-wrap">
             <table class="dads-table" id="roundTable">
               <thead><tr><th>試合</th><th>R</th><th>攻防</th><th>勝敗</th><th>分類（タグ）</th><th>序盤</th><th>エクセキューション</th><th>VOD</th></tr></thead>
@@ -3909,7 +4088,7 @@
         <td><strong>R04</strong></td>
         <td><span class="dads-badge badge-atk">攻撃</span></td>
         <td><span class="dads-badge badge-win">WIN</span></td>
-        <td><span class="dads-badge badge-neutral">Aエグゼキュート</span> <span class="dads-badge badge-neutral">ULT攻め</span> <span class="dads-badge badge-neutral">ポストプラント</span></td>
+        <td><span class="dads-badge badge-neutral">Aエグゼキュート</span> <span class="dads-badge badge-neutral">ULT使用</span> <span class="dads-badge badge-neutral">ポストプラント</span></td>
         <td>FB獲得：Smoke（ヴァンダル）</td>
         <td>主戦場A／A設置（残り1:26）</td>
         <td><a href="https://youtu.be/IJTPUSfFSg0?t=8949" target="_blank" rel="noopener">VOD</a></td>
@@ -3929,7 +4108,7 @@
         <td><strong>R06</strong></td>
         <td><span class="dads-badge badge-atk">攻撃</span></td>
         <td><span class="dads-badge badge-lose">LOSE</span></td>
-        <td><span class="dads-badge badge-neutral">Bエグゼキュート</span> <span class="dads-badge badge-neutral">ポストプラント</span></td>
+        <td><span class="dads-badge badge-neutral">Bエグゼキュート</span> <span class="dads-badge badge-neutral">ULT使用</span> <span class="dads-badge badge-neutral">ポストプラント</span></td>
         <td>FB献上（相手の先制キル）</td>
         <td>主戦場B／B設置（残り1:26）</td>
         <td><a href="https://youtu.be/IJTPUSfFSg0?t=9203" target="_blank" rel="noopener">VOD</a></td>
@@ -3939,7 +4118,7 @@
         <td><strong>R07</strong></td>
         <td><span class="dads-badge badge-atk">攻撃</span></td>
         <td><span class="dads-badge badge-win">WIN</span></td>
-        <td><span class="dads-badge badge-neutral">Aエグゼキュート</span> <span class="dads-badge badge-neutral">ラッシュ</span> <span class="dads-badge badge-neutral">ポストプラント</span></td>
+        <td><span class="dads-badge badge-neutral">Aエグゼキュート</span> <span class="dads-badge badge-neutral">ポストプラント</span></td>
         <td>FB獲得：zander（ファントム）</td>
         <td>主戦場A／A設置（残り0:25）</td>
         <td><a href="https://youtu.be/IJTPUSfFSg0?t=9330" target="_blank" rel="noopener">VOD</a></td>
@@ -4019,7 +4198,7 @@
         <td><strong>R15</strong></td>
         <td><span class="dads-badge badge-def">防衛</span></td>
         <td><span class="dads-badge badge-lose">LOSE</span></td>
-        <td><span class="dads-badge badge-neutral">A防衛</span></td>
+        <td><span class="dads-badge badge-neutral">A防衛</span> <span class="dads-badge badge-neutral">リテイク</span></td>
         <td>FB献上（相手の先制キル）</td>
         <td>主戦場Aで交戦</td>
         <td><a href="https://youtu.be/IJTPUSfFSg0?t=10257" target="_blank" rel="noopener">VOD</a></td>
@@ -4029,7 +4208,7 @@
         <td><strong>R16</strong></td>
         <td><span class="dads-badge badge-def">防衛</span></td>
         <td><span class="dads-badge badge-lose">LOSE</span></td>
-        <td><span class="dads-badge badge-neutral">A防衛</span></td>
+        <td><span class="dads-badge badge-neutral">A防衛</span> <span class="dads-badge badge-neutral">リテイク</span></td>
         <td>FB獲得：NiSMO（ファントム）</td>
         <td>主戦場Aで交戦</td>
         <td><a href="https://youtu.be/IJTPUSfFSg0?t=10370" target="_blank" rel="noopener">VOD</a></td>
@@ -4039,7 +4218,7 @@
         <td><strong>R17</strong></td>
         <td><span class="dads-badge badge-def">防衛</span></td>
         <td><span class="dads-badge badge-lose">LOSE</span></td>
-        <td><span class="dads-badge badge-neutral">B防衛</span></td>
+        <td><span class="dads-badge badge-neutral">B防衛</span> <span class="dads-badge badge-neutral">リテイク</span></td>
         <td>FB献上（相手の先制キル）</td>
         <td>主戦場Bで交戦</td>
         <td><a href="https://youtu.be/IJTPUSfFSg0?t=10536" target="_blank" rel="noopener">VOD</a></td>
@@ -4059,7 +4238,7 @@
         <td><strong>R19</strong></td>
         <td><span class="dads-badge badge-def">防衛</span></td>
         <td><span class="dads-badge badge-lose">LOSE</span></td>
-        <td><span class="dads-badge badge-neutral">A防衛</span></td>
+        <td><span class="dads-badge badge-neutral">A防衛</span> <span class="dads-badge badge-neutral">リテイク</span></td>
         <td>FB獲得：NiSMO（ファントム）</td>
         <td>主戦場Aで交戦</td>
         <td><a href="https://youtu.be/IJTPUSfFSg0?t=10920" target="_blank" rel="noopener">VOD</a></td>
@@ -4119,7 +4298,7 @@
         <td><strong>R04</strong></td>
         <td><span class="dads-badge badge-atk">攻撃</span></td>
         <td><span class="dads-badge badge-win">WIN</span></td>
-        <td><span class="dads-badge badge-neutral">Bエグゼキュート</span> <span class="dads-badge badge-neutral">ラッシュ</span> <span class="dads-badge badge-neutral">ポストプラント</span></td>
+        <td><span class="dads-badge badge-neutral">Bエグゼキュート</span> <span class="dads-badge badge-neutral">ポストプラント</span></td>
         <td>FB獲得：Boni（ヴァンダル）</td>
         <td>主戦場B／B設置（残り0:33）</td>
         <td><a href="https://youtu.be/TZ0sKQWK6r4?t=17890" target="_blank" rel="noopener">VOD</a></td>
@@ -4159,7 +4338,7 @@
         <td><strong>R08</strong></td>
         <td><span class="dads-badge badge-atk">攻撃</span></td>
         <td><span class="dads-badge badge-win">WIN</span></td>
-        <td><span class="dads-badge badge-neutral">Bエグゼキュート</span> <span class="dads-badge badge-neutral">ULT攻め</span> <span class="dads-badge badge-neutral">ポストプラント</span></td>
+        <td><span class="dads-badge badge-neutral">Bエグゼキュート</span> <span class="dads-badge badge-neutral">ULT使用</span> <span class="dads-badge badge-neutral">ポストプラント</span></td>
         <td>FB献上（相手の先制キル）</td>
         <td>主戦場B／B設置（残り0:54）</td>
         <td><a href="https://youtu.be/TZ0sKQWK6r4?t=18440" target="_blank" rel="noopener">VOD</a></td>
@@ -4179,7 +4358,7 @@
         <td><strong>R10</strong></td>
         <td><span class="dads-badge badge-atk">攻撃</span></td>
         <td><span class="dads-badge badge-win">WIN</span></td>
-        <td><span class="dads-badge badge-neutral">Aエグゼキュート</span> <span class="dads-badge badge-neutral">ULT攻め</span> <span class="dads-badge badge-neutral">ポストプラント</span></td>
+        <td><span class="dads-badge badge-neutral">Aエグゼキュート</span> <span class="dads-badge badge-neutral">ULT使用</span> <span class="dads-badge badge-neutral">ポストプラント</span></td>
         <td>FB献上（相手の先制キル）</td>
         <td>主戦場A／A設置（残り1:03）</td>
         <td><a href="https://youtu.be/TZ0sKQWK6r4?t=18688" target="_blank" rel="noopener">VOD</a></td>
@@ -4189,7 +4368,7 @@
         <td><strong>R11</strong></td>
         <td><span class="dads-badge badge-atk">攻撃</span></td>
         <td><span class="dads-badge badge-lose">LOSE</span></td>
-        <td><span class="dads-badge badge-neutral">Bエグゼキュート</span></td>
+        <td><span class="dads-badge badge-neutral">Bエグゼキュート</span> <span class="dads-badge badge-neutral">ULT使用</span></td>
         <td>FB献上（相手の先制キル）</td>
         <td>主戦場B／設置なし</td>
         <td><a href="https://youtu.be/TZ0sKQWK6r4?t=18802" target="_blank" rel="noopener">VOD</a></td>
@@ -4279,7 +4458,7 @@
         <td><strong>R04</strong></td>
         <td><span class="dads-badge badge-atk">攻撃</span></td>
         <td><span class="dads-badge badge-win">WIN</span></td>
-        <td><span class="dads-badge badge-neutral">Aエグゼキュート</span> <span class="dads-badge badge-neutral">ULT攻め</span> <span class="dads-badge badge-neutral">ポストプラント</span></td>
+        <td><span class="dads-badge badge-neutral">Aエグゼキュート</span> <span class="dads-badge badge-neutral">ULT使用</span> <span class="dads-badge badge-neutral">ポストプラント</span></td>
         <td>FB獲得（キル主はvreplay未特定）</td>
         <td>主戦場A／A設置（残り1:02）</td>
         <td><a href="https://youtu.be/gYPV6JA94I4?t=3167" target="_blank" rel="noopener">VOD</a></td>
@@ -4299,7 +4478,7 @@
         <td><strong>R06</strong></td>
         <td><span class="dads-badge badge-atk">攻撃</span></td>
         <td><span class="dads-badge badge-lose">LOSE</span></td>
-        <td><span class="dads-badge badge-neutral">Bエグゼキュート</span> <span class="dads-badge badge-neutral">ULT攻め</span> <span class="dads-badge badge-neutral">ポストプラント</span></td>
+        <td><span class="dads-badge badge-neutral">Bエグゼキュート</span> <span class="dads-badge badge-neutral">ポストプラント</span></td>
         <td>FB献上（相手の先制キル）</td>
         <td>主戦場B／B設置（残り1:26）</td>
         <td><a href="https://youtu.be/gYPV6JA94I4?t=3488" target="_blank" rel="noopener">VOD</a></td>
@@ -4319,7 +4498,7 @@
         <td><strong>R08</strong></td>
         <td><span class="dads-badge badge-atk">攻撃</span></td>
         <td><span class="dads-badge badge-lose">LOSE</span></td>
-        <td><span class="dads-badge badge-neutral">Aエグゼキュート</span></td>
+        <td><span class="dads-badge badge-neutral">Aエグゼキュート</span> <span class="dads-badge badge-neutral">ULT使用</span></td>
         <td>FB献上（相手の先制キル）</td>
         <td>主戦場A／設置なし</td>
         <td><a href="https://youtu.be/gYPV6JA94I4?t=3689" target="_blank" rel="noopener">VOD</a></td>
@@ -4339,7 +4518,7 @@
         <td><strong>R10</strong></td>
         <td><span class="dads-badge badge-atk">攻撃</span></td>
         <td><span class="dads-badge badge-win">WIN</span></td>
-        <td><span class="dads-badge badge-neutral">Bエグゼキュート</span> <span class="dads-badge badge-neutral">ULT攻め</span> <span class="dads-badge badge-neutral">ポストプラント</span></td>
+        <td><span class="dads-badge badge-neutral">Bエグゼキュート</span> <span class="dads-badge badge-neutral">ULT使用</span> <span class="dads-badge badge-neutral">ポストプラント</span></td>
         <td>FB獲得：NiSMO</td>
         <td>主戦場B／B設置（残り0:45）</td>
         <td><a href="https://youtu.be/gYPV6JA94I4?t=3963" target="_blank" rel="noopener">VOD</a></td>
@@ -4349,7 +4528,7 @@
         <td><strong>R11</strong></td>
         <td><span class="dads-badge badge-atk">攻撃</span></td>
         <td><span class="dads-badge badge-win">WIN</span></td>
-        <td><span class="dads-badge badge-neutral">Bエグゼキュート</span> <span class="dads-badge badge-neutral">ULT攻め</span> <span class="dads-badge badge-neutral">ポストプラント</span></td>
+        <td><span class="dads-badge badge-neutral">Bエグゼキュート</span> <span class="dads-badge badge-neutral">ULT使用</span> <span class="dads-badge badge-neutral">ポストプラント</span></td>
         <td>FB獲得：zander</td>
         <td>主戦場B／B設置（残り1:26）</td>
         <td><a href="https://youtu.be/gYPV6JA94I4?t=4051" target="_blank" rel="noopener">VOD</a></td>
@@ -4369,7 +4548,7 @@
         <td><strong>R13</strong></td>
         <td><span class="dads-badge badge-def">防衛</span></td>
         <td><span class="dads-badge badge-lose">LOSE</span></td>
-        <td><span class="dads-badge badge-neutral">B防衛</span></td>
+        <td><span class="dads-badge badge-neutral">B防衛</span> <span class="dads-badge badge-neutral">リテイク</span></td>
         <td>FB献上（相手の先制キル）</td>
         <td>主戦場Bで交戦</td>
         <td><a href="https://youtu.be/gYPV6JA94I4?t=4381" target="_blank" rel="noopener">VOD</a></td>
@@ -4399,7 +4578,7 @@
         <td><strong>R16</strong></td>
         <td><span class="dads-badge badge-def">防衛</span></td>
         <td><span class="dads-badge badge-lose">LOSE</span></td>
-        <td><span class="dads-badge badge-neutral">A防衛</span></td>
+        <td><span class="dads-badge badge-neutral">A防衛</span> <span class="dads-badge badge-neutral">リテイク</span></td>
         <td>FB献上（相手の先制キル）</td>
         <td>主戦場Aで交戦</td>
         <td><a href="https://youtu.be/gYPV6JA94I4?t=4661" target="_blank" rel="noopener">VOD</a></td>
@@ -4409,7 +4588,7 @@
         <td><strong>R17</strong></td>
         <td><span class="dads-badge badge-def">防衛</span></td>
         <td><span class="dads-badge badge-lose">LOSE</span></td>
-        <td><span class="dads-badge badge-neutral">A防衛</span></td>
+        <td><span class="dads-badge badge-neutral">A防衛</span> <span class="dads-badge badge-neutral">リテイク</span></td>
         <td>FB献上（相手の先制キル）</td>
         <td>主戦場Aで交戦</td>
         <td><a href="https://youtu.be/gYPV6JA94I4?t=4790" target="_blank" rel="noopener">VOD</a></td>
@@ -4439,7 +4618,7 @@
         <td><strong>R03</strong></td>
         <td><span class="dads-badge badge-def">防衛</span></td>
         <td><span class="dads-badge badge-win">WIN</span></td>
-        <td><span class="dads-badge badge-neutral">リテイク</span></td>
+        <td><span class="dads-badge badge-neutral">―</span></td>
         <td>FB記録なし（vreplay未検出）</td>
         <td>主戦場不明で交戦</td>
         <td><a href="https://youtu.be/rarg26orGHU?t=15532" target="_blank" rel="noopener">VOD</a></td>
@@ -4599,7 +4778,7 @@
         <td><strong>R19</strong></td>
         <td><span class="dads-badge badge-atk">攻撃</span></td>
         <td><span class="dads-badge badge-lose">LOSE</span></td>
-        <td><span class="dads-badge badge-neutral">Aエグゼキュート</span></td>
+        <td><span class="dads-badge badge-neutral">Aエグゼキュート</span> <span class="dads-badge badge-neutral">ULT使用</span></td>
         <td>FB記録なし（vreplay未検出）</td>
         <td>主戦場A／設置なし</td>
         <td><a href="https://youtu.be/rarg26orGHU?t=17407" target="_blank" rel="noopener">VOD</a></td>
